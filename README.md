@@ -1,6 +1,6 @@
 # Christmas Garden
 
-An ASCII-style Christmas tree decorated with orchids and peonies, with a gift that holds a letter.
+A 3D ASCII Christmas tree decorated with orchids and peonies, with a gift that holds a letter. It snows tiny swan dancers, which pile into drifts around the tree.
 
 ```bash
 python -m pip install -r requirements.txt
