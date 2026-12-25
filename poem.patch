@@ -1,0 +1,30 @@
+From b906b3d2804d44d72683b4a3470ae1db95e0fbe0 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Fri, 25 Dec 2026 16:21:05 +0000
+Subject: [PATCH] Put the poem on the letter
+
+---
+ main.py | 7 ++++---
+ 1 file changed, 4 insertions(+), 3 deletions(-)
+
+diff --git a/main.py b/main.py
+index 7704045..833cde4 100644
+--- a/main.py
++++ b/main.py
+@@ -390,9 +390,10 @@ class App:
+         if grow < 1:
+             return
+         self.write(surf, at, "Merry Christmas", -205, RED, 46)
+-        self.write(surf, at, "Under the tree there is one more present:", -115, INK, 22)
+-        self.write(surf, at, "a playlist, just for you.", -75, INK, 22)
+-        self.write(surf, at, "d  J  d", -5, RED, 34)
++        for i, verse in enumerate(("Elfs sit on shelfs,", "her lovely eyes couldnt tell,",
++                                   "my muse sits in my minds eye,", "loved cherished and made divine. <3")):
++            self.write(surf, at, verse, -125 + 38 * i, INK, 22)
++        self.write(surf, at, "d  J  d", 40, RED, 34)
+         head, tail = LINK.split("?")
+         a = self.write(surf, at, head, 100, (30, 90, 180), 16)
+         b = self.write(surf, at, "?" + tail, 132, (30, 90, 180), 16)
+-- 
+2.43.0
+
